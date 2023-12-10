@@ -44,7 +44,7 @@ Let's make our app not just good-looking but super smart and user-friendly. Here
 - **Report Item Page:** We've created a page where users can report items. It looks good and is ready to go.
 - **User Profile Page:** Users can now view and edit their profiles, both from the front and back ends.
 - **Community Page Backend:** We've laid the groundwork for our community page on the backend.
-### Sprint 1 BackLog
+#### Sprint 1 BackLog
 - **Database Setup:** Continuation of the database setup process, aimed at establishing a secure and scalable data management system.
 - **Team Setup:** Ongoing efforts to ensure that the project is configured and operational on the computers of all team members, facilitating seamless collaboration and development efficiency.
 ## Continue
