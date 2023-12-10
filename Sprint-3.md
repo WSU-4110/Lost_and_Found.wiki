@@ -5,10 +5,9 @@
 - End Date: [December 7, 2023]
 
 ## Meeting Schedule
-- Sprint Planning: [Date & Time]
-- [Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-3-Scrum-Meetings): [Date & Time]
-- Sprint Review: [Date & Time]
-- Sprint Retrospective: [Date & Time]
+- Sprint Planning: [October 31, 2023]
+- [Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-3-Scrum-Meetings)
+- Sprint Review: [December 10, 2023]
 
 ## Team Roles and Responsibilities
 - [List of Team Members and Roles]
