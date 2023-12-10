@@ -6,7 +6,7 @@
 
 ## Meeting Schedule
 - Sprint Planning: [Date & Time]
-- Daily Stand-ups: [Date & Time]
+- Scrum Meetings: [Date & Time]
 - Sprint Review: [Date & Time]
 - Sprint Retrospective: [Date & Time]
 
