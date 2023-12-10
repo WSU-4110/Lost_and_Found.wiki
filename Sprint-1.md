@@ -16,11 +16,17 @@
 ## Sprint Goal
 [Insert Sprint Goal Here]
 
+
 ## Sprint Backlog
 ### Completed
-- 
+- Login and signup page [frontend]
+- Home page [frontend]
+- Setup Flask
+- Draw software architecture
+-  
 ### Continue
-- 
+- Setup database
+- Get project setup on all team members computers
 
 ## Resources and Tools
 - [List of Resources and Tools]
