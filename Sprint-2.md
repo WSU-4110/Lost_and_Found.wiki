@@ -23,7 +23,8 @@
 - Search bar [frontend]
 - Admin login [frontend and backend]
 - Add ability to add new administrators
-- Report item [frontend]
+- Report item page [frontend]
+- User profile page [frontend]
 ### Continue
 - Search bar [backend]
 - Report item [backend]
