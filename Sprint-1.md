@@ -11,10 +11,10 @@
 - Sprint Retrospective: [Date & Time]
 
 ## Team Roles and Responsibilities
-- **Ahmed Minhaj:** Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17]
-- **Yuliya Vaskiv: ** Front-End -> Home Page, Backend -> Database Set Up [FR:8] [NFR:17]
-- **Naje Safford: ** Front-End -> Report Page [FR:3] [NFR:17]
-- **Nadin Razoki: ** Front-End -> User Profile [FR:6] [NFR:17]
+- **Ahmed Minhaj: ** Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17]
+- **Yuliya Vaskiv:  Front-End -> Home Page, Backend -> Database Set Up [FR:8] [NFR:17]
+- **Naje Safford:** Front-End -> Report Page [FR:3] [NFR:17]
+- **Nadin Razoki:** Front-End -> User Profile [FR:6] [NFR:17]
 ## Sprint Goal
 Our main focus for Sprint 1 is to kick things off by setting up the basics and making sure we're all on the same track. Here's what we're aiming to do:
  We'll put together the first pages of our app – that's the login, signup, and home pages. We're going for something that looks good and is super easy to use. Behind the scenes, we'll get our database sorted and hook up Flask, which is the magic that makes everything work.
