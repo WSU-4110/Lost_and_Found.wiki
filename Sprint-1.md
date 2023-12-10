@@ -1,4 +1,4 @@
-# Sprint 1 
+## Sprint 1 Breakdown
 
 ## Sprint Timeline
 - Start Date: [September 24, 2023]
