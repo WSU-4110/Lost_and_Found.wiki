@@ -1,42 +1,42 @@
+# Sprint Goal
+Our main focus for Sprint 1 is to kick things off by setting up the basics and making sure we're all on the same track. Here's what we're aiming to do:
+ We'll put together the first pages of our app – that's the login, signup, and home pages. We're going for something that looks good and is super easy to use. Behind the scenes, we'll get our database sorted and hook up Flask, which is the magic that makes everything work.
+It's important that everyone on the team can jump in and work from their computers, so we'll make that happen too. We're not just building; we're planning too. We'll finish up our Software Requirements Specification (SRS) to outline what our app needs to do. We're also nailing down our software architecture – that’s like drawing the blueprint for how our app will be built and how all the pieces fit together. By the end of Sprint 1, we’ll have the groundwork laid out. This means we're ready to start adding more cool stuff to our app in the next sprints!
 
-
-## Sprint Timeline
+# Sprint Timeline
 - Start Date: [September 24, 2023]
 - End Date: [October 7, 2023]
 
-## Meeting Schedule
+# Meeting Schedule
 - Sprint Planning: [Date & Time]
 - [Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-1-scrum-meetings): [Date & Time]
 - Sprint Review: [Date & Time]
 - Sprint Retrospective: [Date & Time]
 
-## Team Roles and Responsibilities
+# Team Roles and Responsibilities
 - **Ahmed Minhaj:** Front-End -> Login and Signup Page **[FR:2] [FR:1] [NFR:17]**
 - **Yuliya Vaskiv:** Front-End -> Home Page, Backend -> Database Set Up **[FR:8] [NFR:17]**
 - **Naje Safford:** Front-End -> Report Page **[FR:3] [NFR:17]**
 - **Nadin Razoki:** Front-End -> User Profile **[FR:6] [NFR:17]**
-## Sprint Goal
-Our main focus for Sprint 1 is to kick things off by setting up the basics and making sure we're all on the same track. Here's what we're aiming to do:
- We'll put together the first pages of our app – that's the login, signup, and home pages. We're going for something that looks good and is super easy to use. Behind the scenes, we'll get our database sorted and hook up Flask, which is the magic that makes everything work.
-It's important that everyone on the team can jump in and work from their computers, so we'll make that happen too. We're not just building; we're planning too. We'll finish up our Software Requirements Specification (SRS) to outline what our app needs to do. We're also nailing down our software architecture – that’s like drawing the blueprint for how our app will be built and how all the pieces fit together. By the end of Sprint 1, we’ll have the groundwork laid out. This means we're ready to start adding more cool stuff to our app in the next sprints!
 
-## Sprint Backlog
-### Completed
+
+# Sprint Backlog
+## Completed
 - **Frontend Development:** Successfully developed and implemented the login and signup pages, as well as the Home page, ensuring a cohesive and user-friendly interface
 - **Flask Integration:** Achieved the integration of Flask for backend functionalities, contributing to a robust server-side framework.
 - **Software Architecture Design:** Completed the design of the software architecture, establishing a solid foundation for the application’s structure and workflow.
 - **Software Requirements Specification (SRS):** Formulated and finalized the Software Requirements Specification (SRS), providing a comprehensive outline of the application's required functionalities and features.
-### Continue
+## Continue
 - **Database Setup:** Continuation of the database setup process, aimed at establishing a secure and scalable data management system.
 - **Team Setup:** Ongoing efforts to ensure that the project is configured and operational on the computers of all team members, facilitating seamless collaboration and development efficiency.
 
-## Resources and Tools
+# Resources and Tools
 - **Flowbite:** For designing our application's front-end.
 - **Notion:** To manage team tasks and documentation.
 - **AWS:** For our database solutions.
 - **Zoom:** For all our team meetings and communications.
 
-## Challenges
+# Challenges
 In our journey so far, we've encountered a few significant challenges:
 
 **AWS Database Configuration:** One of our initial hurdles involved an AWS database configuration that resulted in an unexpected bill of $700. This was a tough lesson in the importance of meticulous configuration and monitoring of cloud resources. In response, we've implemented stricter controls and regular reviews to prevent such issues in the future.
