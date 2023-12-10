@@ -6,7 +6,7 @@
 
 ## Meeting Schedule
 - Sprint Planning: [Date & Time]
--[Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-3-Scrum-Meetings): [Date & Time]
+- [Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-3-Scrum-Meetings): [Date & Time]
 - Sprint Review: [Date & Time]
 - Sprint Retrospective: [Date & Time]
 
