@@ -1,7 +1,16 @@
 # Sprint Goal
-Our main focus for Sprint 1 is to kick things off by setting up the basics and making sure we're all on the same track. Here's what we're aiming to do:
- We'll put together the first pages of our app – that's the login, signup, and home pages. We're going for something that looks good and is super easy to use. Behind the scenes, we'll get our database sorted and hook up Flask, which is the magic that makes everything work.
-It's important that everyone on the team can jump in and work from their computers, so we'll make that happen too. We're not just building; we're planning too. We'll finish up our Software Requirements Specification (SRS) to outline what our app needs to do. We're also nailing down our software architecture – that’s like drawing the blueprint for how our app will be built and how all the pieces fit together. By the end of Sprint 1, we’ll have the groundwork laid out. This means we're ready to start adding more cool stuff to our app in the next sprints!
+Hey team, here's our game plan for Sprint 1:
+
+ - Kickstarting with Key Pages: We're diving in to create our app's first pages - that’s the login, signup, and home pages. Our aim? Make them not just 
+   look great but is super user-friendly too.
+ - Setting Up the Engine Room: Under the hood, we're going to set up our database and get Flask in action. It’s all about making sure the tech behind the 
+   scenes are solid and ready to roll.
+ - Team Collaboration: We're making sure everyone can jump in and contribute from their own setups. Everyone’s in on this, no matter where you are.
+ - Blueprints and Plans: It's not all about building; we're also sketching out our master plan. We’ll wrap up our Software Requirements Specification (SRS) to outline exactly what our app needs to do.
+ - Designing the Blueprint: And hey, we're putting down our software architecture too. Think of it as drawing up the master blueprint of how our app’s 
+   going to be built.
+
+By the end of this sprint, we'll have a solid foundation laid out. So let’s gear up to add even more awesome features in the upcoming sprints!
 
 # Sprint Timeline
 - Start Date: [September 24, 2023]
