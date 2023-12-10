@@ -1,12 +1,8 @@
 # Sprint 2 Plan
 
 ## Sprint Timeline
-- Start Date: [October 15, 2023]
-- End Date: [October 28, 2023]
-
-## Sprint Timeline
-- Start Date: [Date]
-- End Date: [Date]
+- Start Date: [October 12, 2023]
+- End Date: [November 02, 2023]
 
 ## Meeting Schedule
 - Sprint Planning: [Date & Time]
@@ -22,9 +18,15 @@
 
 ## Sprint Backlog
 ### Completed
-- 
+- Login and signup backend
+- Setup database
+- Search bar [frontend]
+- Admin login [frontend and backend]
+- Add ability to add new administrators
+- Report item [frontend]
 ### Continue
-- 
+- Search bar [backend]
+- Report item [backend]
 
 ## Resources and Tools
 - [List of Resources and Tools]
