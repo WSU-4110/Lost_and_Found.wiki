@@ -31,7 +31,7 @@ It's important that everyone on the team can jump in and work from their compute
 ## Resources and Tools
 - **Flowbite:** For designing our application's front-end.
 - **Notion:** To manage team tasks and documentation.
-- **AWS:**For our database solutions.
+- **AWS:** For our database solutions.
 - **Zoom:** For all our team meetings and communications.
 
 ## Potential Risks or Challenges
