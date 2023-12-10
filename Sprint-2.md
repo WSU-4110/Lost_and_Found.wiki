@@ -30,7 +30,10 @@
 - Report item [backend]
 
 ## Resources and Tools
-- [List of Resources and Tools]
+- **Flowbite:** For designing our application's front-end.
+- **Notion:** To manage team tasks and documentation.
+- **AWS:** For our database solutions.
+- **Zoom:** For all our team meetings and communications.
 
 ## Potential Risks or Challenges
 - [List of Identified Risks and Mitigation Plans]
