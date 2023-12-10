@@ -22,12 +22,11 @@
 - Discussion page [frontend]
 - Discussion page [backend]
 - Report item page [backend]
-- Add chat feature
 - OTP verification
+- Continuous integration test
 ### Continue
 - Identification card (ID) verification 
 - Upload post after 20 minutes for security
-- Allow administrators to send 
 
 ## Resources and Tools
 - [List of Resources and Tools]
