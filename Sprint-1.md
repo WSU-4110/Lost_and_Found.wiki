@@ -34,5 +34,11 @@ It's important that everyone on the team can jump in and work from their compute
 - **AWS:** For our database solutions.
 - **Zoom:** For all our team meetings and communications.
 
-## Potential Risks or Challenges
-- [List of Identified Risks and Mitigation Plans]
+## Challenges
+In our journey so far, we've encountered a few significant challenges:
+
+**AWS Database Configuration:** One of our initial hurdles involved an AWS database configuration that resulted in an unexpected bill of $700. This was a tough lesson in the importance of meticulous configuration and monitoring of cloud resources. In response, we've implemented stricter controls and regular reviews to prevent such issues in the future.
+
+**Python Setup on Team Member Laptops:** Setting up Python on some team members' laptops proved more challenging than anticipated, revealing variations in our team's technical setup. We've since standardized the development environment across the team to streamline this process and ensure everyone can contribute without technical hindrances.
+
+Addressing these issues has been a learning curve, but it has also strengthened our approach to resource management and team collaboration.
