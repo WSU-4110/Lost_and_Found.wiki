@@ -22,8 +22,8 @@
 - Login and signup page [frontend]
 - Home page [frontend]
 - Setup Flask
-- Draw software architecture
--  
+- Design software architecture
+- Determine the software requirements specifications [SRS]
 ### Continue
 - Setup database
 - Get project setup on all team members computers
