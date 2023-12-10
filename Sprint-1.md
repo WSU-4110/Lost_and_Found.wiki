@@ -1,8 +1,8 @@
 # Sprint 1 Plan
 
 ## Sprint Timeline
-- Start Date: [September 24, 2023]
-- End Date: [October 7, 2023]
+- Start Date: [September 14, 2023]
+- End Date: [October 12, 2023]
 
 ## Meeting Schedule
 - Sprint Planning: [Date & Time]
