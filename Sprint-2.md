@@ -23,8 +23,8 @@ Let's make our app not just good-looking but super smart and user-friendly. Here
 
 # Responsibilities
 - **Ahmed Minhaj:** 
-  - Back-End -> Login and Signup Page, Admin Login and features, Database Set Up.    **[FR:2] [FR:1] [FR:11] [FR:10] [FR:9]**
-  - File Structure Setup(Flask to Django). 
+  - Back-End -> Login and Signup Page, Admin Login and features    **[FR:2] [FR:1] [FR:11] [FR:10] [FR:9]**
+  - File Structure Setup(Flask to Django), Database Set Up 
 - **Yuliya Vaskiv:** 
   - Front-End -> Search bar for Posts, Chat Features
   - Backend -> Community Page **[FR:8] [FR:5] [NFR:17]**
@@ -44,6 +44,9 @@ Let's make our app not just good-looking but super smart and user-friendly. Here
 - **Report Item Page:** We've created a page where users can report items. It looks good and is ready to go.
 - **User Profile Page:** Users can now view and edit their profiles, both from the front and back ends.
 - **Community Page Backend:** We've laid the groundwork for our community page on the backend.
+### Sprint 1 BackLog
+- **Database Setup:** Continuation of the database setup process, aimed at establishing a secure and scalable data management system.
+- **Team Setup:** Ongoing efforts to ensure that the project is configured and operational on the computers of all team members, facilitating seamless collaboration and development efficiency.
 ## Continue
 - **Search Bar Backend:** We’re now focusing on making the search bar work from the backend. This means making sure it searches correctly.
 - **Community Page Frontend:** We've laid the groundwork for our community page on the backend now we have to focus on the user-friendly UI design.
