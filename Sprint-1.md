@@ -17,10 +17,9 @@ By the end of this sprint, we'll have a solid foundation laid out. So let’s ge
 - End Date: [October 7, 2023]
 
 # Meeting Schedule
-- Sprint Planning: [Date & Time]
+- Sprint Planning: [September 22, 2023]
 - [Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-1-scrum-meetings): [Date & Time]
-- Sprint Review: [Date & Time]
-- Sprint Retrospective: [Date & Time]
+- Sprint Review: [October 8, 2023]
 
 # Team Roles and Responsibilities
 - **Ahmed Minhaj:** Front-End -> Login and Signup Page **[FR:2] [FR:1] [NFR:17]**
