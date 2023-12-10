@@ -1,8 +1,8 @@
 # Sprint 1 Plan
 
 ## Sprint Timeline
-- Start Date: [Date]
-- End Date: [Date]
+- Start Date: [September 24, 2023]
+- End Date: [October 7, 2023]
 
 ## Meeting Schedule
 - Sprint Planning: [Date & Time]
