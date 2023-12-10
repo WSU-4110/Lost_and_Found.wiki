@@ -11,7 +11,7 @@
 - Sprint Retrospective: [Date & Time]
 
 ## Team Roles and Responsibilities
-- **Ahmed Minhaj: ** Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17]
+- **Ahmed Minhaj:** Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17]
 - **Yuliya Vaskiv: ** Front-End -> Home Page, Backend -> Database Set Up [FR:8] [NFR:17]
 - **Naje Safford: ** Front-End -> Report Page [FR:3] [NFR:17]
 - **Nadin Razoki: ** Front-End -> User Profile [FR:6] [NFR:17]
