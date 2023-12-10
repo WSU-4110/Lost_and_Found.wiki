@@ -20,19 +20,19 @@ It's important that everyone on the team can jump in and work from their compute
 
 ## Sprint Backlog
 ### Completed
-- Frontend Development: Successfully developed and implemented the login and signup pages, as well as the Home page, ensuring a cohesive and user-friendly interface
-- Flask Integration: Achieved the integration of Flask for backend functionalities, contributing to a robust server-side framework.
-- Software Architecture Design: Completed the design of the software architecture, establishing a solid foundation for the application’s structure and workflow.
-- Software Requirements Specification (SRS): Formulated and finalized the Software Requirements Specification (SRS), providing a comprehensive outline of the application's required functionalities and features.
+- **Frontend Development:** Successfully developed and implemented the login and signup pages, as well as the Home page, ensuring a cohesive and user-friendly interface
+- **Flask Integration:** Achieved the integration of Flask for backend functionalities, contributing to a robust server-side framework.
+- **Software Architecture Design:** Completed the design of the software architecture, establishing a solid foundation for the application’s structure and workflow.
+- **Software Requirements Specification (SRS):** Formulated and finalized the Software Requirements Specification (SRS), providing a comprehensive outline of the application's required functionalities and features.
 ### Continue
-- Database Setup: Continuation of the database setup process, aimed at establishing a secure and scalable data management system.
-- Team Setup: Ongoing efforts to ensure that the project is configured and operational on the computers of all team members, facilitating seamless collaboration and development efficiency.
+- **Database Setup:** Continuation of the database setup process, aimed at establishing a secure and scalable data management system.
+- **Team Setup:** Ongoing efforts to ensure that the project is configured and operational on the computers of all team members, facilitating seamless collaboration and development efficiency.
 
 ## Resources and Tools
-- Flowbite: For designing our application's front-end.
-- Notion: To manage team tasks and documentation.
-- AWS: For our database solutions.
-- Zoom: For all our team meetings and communications.
+- **Flowbite:** For designing our application's front-end.
+- **Notion:** To manage team tasks and documentation.
+- **AWS:**For our database solutions.
+- **Zoom:** For all our team meetings and communications.
 
 ## Potential Risks or Challenges
 - [List of Identified Risks and Mitigation Plans]
