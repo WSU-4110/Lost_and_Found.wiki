@@ -43,18 +43,28 @@ Cheers to a successful sprint ahead! 🚀🌟
 
 
 # Sprint Backlog
-## Completed
-- Add comment feature
-- Discussion page [frontend]
-- Discussion page [backend]
-- Report item page [backend]
-- OTP verification
-- Continuous integration test
-- Admin view [Frontend, Backend]
-- "My post", "Community Page" [Front End]
-## Continue
-- Identification card (ID) detection( closed as we didn't implement pictures in our report creation function) code is still in the repo but it has bugs which need to be resolved
-- Upload post after 20 minutes for security(Closed because our OTP verification is very strong which can prevent any malicious post)
+
+## Completed Tasks
+
+- **Comments Functionality**: We implemented the ability to create comments on posts.
+
+- **Discussion Page**: Our discussion page is now fully functional. 
+
+- **Report Item Page**: Developed backend functionality allowing users to report missing items from their account.
+
+- **Security Enhancements**: Implemented OTP (One-Time Password) verification for heightened security measures.
+
+- **Continuous Integration testing**: Introduced Continuous Integration testing to ensure ongoing code reliability.
+
+- **Admin View**: Completed frontend and backend components of the Admin view feature.
+
+- **User Interface Enhancements**: Finalized "My Post" section and the "Community Page" in the frontend.
+
+## Tasks in Progress
+
+- **Identification Card (ID) Detection**: Code for ID detection is present in the repository but requires debugging to resolve existing issues. Note: Currently closed due to the absence of picture implementation in the report creation function.
+
+- **Post Upload Security Delay**: Initially planned for a 20-minute upload delay for security purposes. Closed due to robustness of OTP verification in preventing malicious postings.
 
 
 
