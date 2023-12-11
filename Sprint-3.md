@@ -6,18 +6,19 @@
 
 ## Meeting Schedule
 - Sprint Planning: [October 31, 2023]
-- (https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-3-Scrum-Meetings)
+- [Scrum Meeting](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-3-Scrum-Meetings)
 - Sprint Review: [December 10, 2023]
 
 ## Team Roles and Responsibilities
-- [List of Team Members and Roles]
-- Ahmed Minhaj: Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17]
-- Yuliya Vaskiv: Front-End -> Home Page, Report creation and display Backend, fixing Post -> Database Set Up [FR:8] [NFR:17]
-- Naje Safford: Front-End -> Report Page [FR:3] [NFR:17]
+- Ahmed Minhaj: Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17] [FR8]
+- Yuliya Vaskiv: Front-End -> Home Page, Report creation and display Backend, fixing Post, adding Comment section-> Database Set Up [FR:8] [NFR:17] [FR5] [FR8] [FR13] 
+- Naje Safford: Front-End -> Report Page [FR:3] [NFR:17] 
 - Nadin Razoki: Front-End -> User Profile [FR:6] [NFR:17]
 
 ## Sprint Goal
-[Insert Sprint Goal Here]
+- Search Bar Backend: We’re now focusing on making the search bar work from the backend. This means making sure it searches correctly.
+- Community Page Frontend: We've laid the groundwork for our community page on the backend now we have to focus on the user-friendly UI design.
+- Comment Feature Backend: We implemented the frontend of the comment feature which was the switch from the chat feature due to complexity.
 
 ## Sprint Backlog
 ### Completed
@@ -39,3 +40,6 @@
 
 ## Potential Risks or Challenges
 - [List of Identified Risks and Mitigation Plans]
+- Switching to Comment rather than sticking to the individual Chat feature.
+- Making Sure that Post and Report display the right timezone in searching by date.
+- Implementing better front-end solutions.
