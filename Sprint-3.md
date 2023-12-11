@@ -12,8 +12,8 @@
 ## Team Roles and Responsibilities
 - Ahmed Minhaj: Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17] [FR8]
 - Yuliya Vaskiv: Front-End -> Home Page, Report creation and display Backend, fixing Post, adding Comment section-> Database Set Up [FR:8] [NFR:17] [FR5] [FR8] [FR13] 
-- Naje Safford: Front-End -> Report Page [FR:3] [NFR:17] 
-- Nadin Razoki: Front-End -> User Profile [FR:6] [NFR:17]
+- Naje Safford: Front-End -> Report Page [FR:3] [NFR:17] -> finalizing documentation
+- Nadin Razoki: Front-End -> User Profile [FR:6] [NFR:17] -> finalizing documentation
 
 ## Sprint Goal
 - Search Bar Backend: We’re now focusing on making the search bar work from the backend. This means making sure it searches correctly.
