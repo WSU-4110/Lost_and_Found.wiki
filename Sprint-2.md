@@ -18,7 +18,7 @@ Let's make our app not just good-looking but super smart and user-friendly. Here
 # Meeting Schedule
 - Sprint Planning: [October 10, 2023]
 - [Scrum Meetings](https://github.com/WSU-4110/Lost_and_Found/wiki/Sprint-2-Scrum-Meetings)
-- Sprint Review: [November 03, 2023]
+- Sprint Retrospective: [November 03, 2023]
 
 # Responsibilities
 - **Ahmed Minhaj:** 
