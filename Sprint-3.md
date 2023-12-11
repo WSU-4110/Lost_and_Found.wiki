@@ -1,4 +1,8 @@
-# Sprint 3 Plan
+## Sprint Goal
+- Search Bar Backend: We’re now focusing on making the search bar work from the backend. This means making sure it searches correctly.
+- Community Page Frontend: We've laid the groundwork for our community page on the backend now we have to focus on the user-friendly UI design.
+- Comment Feature Backend: We implemented the frontend of the comment feature which was the switch from the chat feature due to complexity.
+
 
 ## Sprint Timeline
 - Start Date: [November 2, 2023]
@@ -19,10 +23,6 @@
 - Naje Safford: Front-End -> Report Page [FR:3] [NFR:17] -> finalizing documentation
 - Nadin Razoki: Front-End -> User Profile [FR:6] [NFR:17] -> finalizing documentation
 
-## Sprint Goal
-- Search Bar Backend: We’re now focusing on making the search bar work from the backend. This means making sure it searches correctly.
-- Community Page Frontend: We've laid the groundwork for our community page on the backend now we have to focus on the user-friendly UI design.
-- Comment Feature Backend: We implemented the frontend of the comment feature which was the switch from the chat feature due to complexity.
 
 ## Sprint Backlog
 ### Completed
