@@ -12,7 +12,6 @@
 
 - **Accomplishments:**
   - Moved project from Flask to Django and set up the file structure.
-  - Laid the groundwork for the community page on the backend.
 
 ## Scrum Meetings
 
