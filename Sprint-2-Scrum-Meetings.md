@@ -13,7 +13,7 @@
 - **Accomplishments:**
   - Moved project from Flask to Django and set up the file structure.
 
-## Scrum Meetings
+# Scrum Meetings
 
 ### Thursday (10/12/2023):
 
