@@ -12,12 +12,6 @@
 
 - **Accomplishments:**
   - Moved project from Flask to Django and set up the file structure.
-  - Completed backend for login and signup.
-  - Successfully set up the database securely.
-  - Added a search bar on the user side for enhanced usability.
-  - Enabled admin login and additional features.
-  - Developed a page for users to report items.
-  - Implemented a user profile page on both the front and back ends.
   - Laid the groundwork for the community page on the backend.
 
 ## Scrum Meetings
@@ -26,12 +20,10 @@
 
 - **Discussion:** 
   - **Tasks:**
-    - Continuing the database setup process.
-    - Ensuring project configuration across all team members' computers.
+    - Discuss possible admin features.
 
 - **Accomplishments:**
-  - Continued the database setup process.
-  - Verified project configuration on all team members' computers.
+  - Implemented admin login.
 
 ### Tuesday (10/17/2023):
 
@@ -86,10 +78,10 @@
 
 - **Discussion:** 
   - **Tasks:**
-    - Finalizing tasks and preparing for the Sprint Retrospective.
+    - Finalizing tasks and preparing for the Sprint Presentation.
 
 - **Accomplishments:**
-  - Finalized outstanding tasks and preparations for the Sprint Retrospective.
+  - Finalized outstanding tasks for the Presentation.
 
 ## Sprint Retrospective Meeting (Friday 11/3/2023):
 
@@ -98,4 +90,4 @@
     - Reflecting on the sprint, identifying successes, and areas for improvement.
 
 - **Accomplishments:**
-  - Reflective discussion on the sprint, acknowledging successes and areas for improvement.
+  - Discussed methods to improve to implement in next sprint
