@@ -10,7 +10,11 @@
 - Sprint Review: [December 10, 2023]
 
 ## Team Roles and Responsibilities
-- Ahmed Minhaj: Front-End -> Login and Signup Page [FR:2] [FR:1] [NFR:17] [FR8]
+- Ahmed Minhaj: <br>
+  - Frontend: OTP Verification, Report Creation and Display,  Admin View , "My-posts" Page, Community Page 
+  - Backend: OTP Verification,  Admin View , ID detection
+  -  finalizing documentation
+  - [FR:3] [FR:1]  [FR:8] [FR:11] [NFR:12]  [NFR:17] [NFR:18] [NFR:21] (Completed Tasks)
 - Yuliya Vaskiv: Front-End -> Home Page, Report creation and display Backend, fixing Post, adding Comment section-> Database Set Up [FR:8] [NFR:17] [FR5] [FR8] [FR13] 
 - Naje Safford: Front-End -> Report Page [FR:3] [NFR:17] -> finalizing documentation
 - Nadin Razoki: Front-End -> User Profile [FR:6] [NFR:17] -> finalizing documentation
@@ -29,17 +33,12 @@
 - OTP verification
 - Continuous integration test
 ### Continue
-- Identification card (ID) verification 
-- Upload post after 20 minutes for security
+- Identification card (ID) detection( closed as we didn't implemented pictures in our report creation function) code is still in the repo but it has bugs which needs to be resolved
+- Upload post after 20 minutes for security(Closed because our OTP verification is very strong which can prevent any malicious post)
 
-## Resources and Tools
-- **Flowbite:** For designing our application's front-end.
-- **Notion:** To manage team tasks and documentation.
-- **AWS:** For our database solutions.
-- **Zoom:** For all our team meetings and communications.
+
 
 ## Potential Risks or Challenges
-- [List of Identified Risks and Mitigation Plans]
 - Switching to Comment rather than sticking to the individual Chat feature.
 - Making Sure that Post and Report display the right timezone in searching by date.
-- Implementing better front-end solutions.
+
