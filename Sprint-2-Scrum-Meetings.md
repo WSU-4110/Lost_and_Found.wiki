@@ -1,6 +1,6 @@
-# Sprint Meetings
+# Sprint 2 Meetings
 
-## Sprint Planning Meeting - Tuesday (10/10/2023):
+## Sprint Planning Meeting (Tuesday 10/10/2023):
 
 - **Discussion:** Sprint Planning
   - **Tasks:**
@@ -20,7 +20,7 @@
   - Implemented a user profile page on both the front and back ends.
   - Laid the groundwork for the community page on the backend.
 
-## Scrum Meetings:
+## Scrum Meetings
 
 ### Thursday (10/12/2023):
 
@@ -91,7 +91,7 @@
 - **Accomplishments:**
   - Finalized outstanding tasks and preparations for the Sprint Retrospective.
 
-## Sprint Retrospective Meeting - Friday (11/3/2023):
+## Sprint Retrospective Meeting (Friday 11/3/2023):
 
 - **Discussion:** Sprint Retrospective
   - **Tasks:**
