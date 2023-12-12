@@ -11,7 +11,7 @@
 # Scrum Meetings
 ### Thursday (11/2/2023):
 
-- **Discussion:**
+- **Discussion:** Interaction & Verification
 - **Accomplishments:**
   - Optimizing User Interaction:
     - Implemented OTP verification for secure user login and signup.
@@ -23,7 +23,7 @@
 
 ### Tuesday (11/7/2023):
 
-- **Discussion:**
+- **Discussion:** ID & Reporting
 - **Accomplishments:**
   - Backend Refinement:
     - Continued work on report creation and display.
@@ -31,7 +31,7 @@
 
 ### Thursday (11/9/2023):
 
-- **Discussion:**
+- **Discussion:** Home Page
 - **Accomplishments:**
   - Frontend Enhancement:
     - Developed a vibrant and user-friendly home page.
@@ -39,7 +39,7 @@
 
 ### Tuesday (11/14/2023):
 
-- **Discussion:**
+- **Discussion:** Admin
 - **Accomplishments:**
   - Admin Empowerment:
     - Implemented Admin View for better management.
@@ -48,14 +48,14 @@
 
 ### Thursday (11/16/2023):
 
-- **Discussion:**
+- **Discussion:** Comment Feature
 - **Accomplishments:**
   - New Features Introduction:
     - Discussed potential risks and challenges of switching to Comment feature.
 
 ### Tuesday (11/21/2023):
 
-- **Discussion:**
+- **Discussion:** User Profile
 - **Accomplishments:**
   - Frontend Refinement:
     - Continued work on the report page.
@@ -63,7 +63,7 @@
 
 ### Thursday (11/23/2023):
 
-- **Discussion:**
+- **Discussion:** Testing
 - **Accomplishments:**
   - Continuous Integration:
     - Implemented continuous integration tests.
@@ -72,28 +72,28 @@
 
 ### Tuesday (11/28/2023):
 
-- **Discussion:**
+- **Discussion:** Discussion Page Completion
 - **Accomplishments:**
   - Finalization:
     - Completed the "Discussion" page on both frontend and backend.
 
 ### Thursday (11/30/2023):
 
-- **Discussion:**
+- **Discussion:** Time Feature
 - **Accomplishments:**
   - Potential Risks:
-    - Discussed risks associated with post and report displaying the correct timezone.
+    - Discussed risks associated with post and report displaying the correct time zone.
 
 ### Tuesday (12/5/2023):
 
-- **Discussion:**
+- **Discussion:** Comment Feature Continued
 - **Accomplishments:**
   - New Features Implementation:
     - Explored and decided on the implementation of a Comment feature.
 
 ### Thursday (12/7/2023):
 
-- **Discussion:**
+- **Discussion:** ID Detection
 - **Accomplishments:**
   - Identified Challenges:
     - Resolving bugs in ID detection.
