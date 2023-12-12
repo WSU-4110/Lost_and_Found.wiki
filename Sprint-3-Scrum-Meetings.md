@@ -14,10 +14,10 @@
 - **Discussion:**
 - **Accomplishments:**
   - Optimizing User Interaction:
-    - Implemented OTP verification for secure user login and signup [Ahmed Minhaj].
+    - Implemented OTP verification for secure user login and signup.
   - Strengthening Backend:
-    - Worked on backend support for report creation and display [Yuliya Vaskiv].
-    - Explored ID detection functionality (Closed due to bugs) [Ahmed Minhaj].
+    - Worked on backend support for report creation and display.
+    - Explored ID detection functionality.
   - Identified Challenges:
     - Switching to Comment instead of an individual Chat feature.
 
@@ -26,25 +26,25 @@
 - **Discussion:**
 - **Accomplishments:**
   - Backend Refinement:
-    - Continued work on report creation and display [Yuliya Vaskiv].
-    - Resolved challenges with ID detection [Ahmed Minhaj].
+    - Continued work on report creation and display.
+    - Resolved challenges with ID detection.
 
 ### Thursday (11/9/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - Frontend Enhancement:
-    - Developed a vibrant and user-friendly home page [Yuliya Vaskiv].
-    - Improved "My Posts" page [Ahmed Minhaj].
+    - Developed a vibrant and user-friendly home page.
+    - Improved "My Posts" page.
 
 ### Tuesday (11/14/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - Admin Empowerment:
-    - Implemented Admin View for better management [Ahmed Minhaj].
+    - Implemented Admin View for better management.
   - Documentation:
-    - Finalized comprehensive project documentation [Ahmed Minhaj].
+    - Finalized comprehensive project documentation.
 
 ### Thursday (11/16/2023):
 
@@ -58,46 +58,46 @@
 - **Discussion:**
 - **Accomplishments:**
   - Frontend Refinement:
-    - Continued work on the report page [Naje Safford].
-    - Improved user profile page [Nadin Razoki].
+    - Continued work on the report page.
+    - Improved user profile page.
 
 ### Thursday (11/23/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - Continuous Integration:
-    - Implemented continuous integration tests [Ahmed Minhaj].
+    - Implemented continuous integration tests.
   - Identified Challenges:
-    - Ensuring correct time zone display for posts and reports [Development Team].
+    - Ensuring correct time zone display for posts and reports.
 
 ### Tuesday (11/28/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - Finalization:
-    - Completed the "Discussion" page on both frontend and backend [Development Team].
+    - Completed the "Discussion" page on both frontend and backend.
 
 ### Thursday (11/30/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - Potential Risks:
-    - Discussed risks associated with post and report displaying the correct timezone [Development Team].
+    - Discussed risks associated with post and report displaying the correct timezone.
 
 ### Tuesday (12/5/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - New Features Implementation:
-    - Explored and decided on the implementation of a Comment feature [Development Team].
+    - Explored and decided on the implementation of a Comment feature.
 
 ### Thursday (12/7/2023):
 
 - **Discussion:**
 - **Accomplishments:**
   - Identified Challenges:
-    - Resolving bugs in ID detection [Ahmed Minhaj].
-    - Ensuring the correct display of time zones in post and report searches [Development Team].
+    - Resolving bugs in ID detection.
+    - Ensuring the correct display of time zones in post and report searches.
 
 ## Sprint Retrospective Meeting (Sunday 12/10/2023):
 
