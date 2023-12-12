@@ -51,7 +51,7 @@
 - **Discussion:**
 - **Accomplishments:**
   - New Features Introduction:
-    - Discussed potential risks and challenges of switching to Comment feature [Development Team].
+    - Discussed potential risks and challenges of switching to Comment feature.
 
 ### Tuesday (11/21/2023):
 
