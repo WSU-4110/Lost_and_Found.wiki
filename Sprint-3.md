@@ -70,7 +70,7 @@ Cheers to a successful sprint ahead! 🚀🌟
 
 ## Challenges
 
-
+Here's a look at some of the issues encountered in this sprint. 
 
 - **Changing Chat Feature to Comment Section**: Shifting from our individual chat feature to implementing a comment on posts feature might mean reworking code and interfaces. We'll plan and communicate well to smoothly blend in this new feature without disrupting the existing flow.
 
