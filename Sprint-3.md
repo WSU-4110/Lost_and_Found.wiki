@@ -44,7 +44,7 @@ Cheers to a successful sprint ahead! 🚀🌟
 
 # Sprint Backlog
 
-## Completed Tasks
+## Completed
 
 - **Comments Functionality**: We implemented the ability to create comments on posts.
 
@@ -60,7 +60,7 @@ Cheers to a successful sprint ahead! 🚀🌟
 
 - **User Interface Enhancements**: Finalized "My Post" section and the "Community Page" in the frontend.
 
-## Tasks in Progress
+## Continue
 
 - **Identification Card (ID) Detection**: Code for ID detection is present in the repository but requires debugging to resolve existing issues. Note: Currently closed due to the absence of picture implementation in the report creation function.
 
@@ -68,7 +68,12 @@ Cheers to a successful sprint ahead! 🚀🌟
 
 
 
-## Potential Risks or Challenges
-- Switching to Comment rather than sticking to the individual Chat feature.
-- Making Sure that Post and Report display the right timezone in searching by date.
+## Challenges
 
+
+
+- **Changing Chat Feature to Comment Section**: Shifting from our individual chat feature to implementing a comment on posts feature might mean reworking code and interfaces. We'll plan and communicate well to smoothly blend in this new feature without disrupting the existing flow.
+
+- **Timezone Hassles**: Post and Report displayed the incorrect timezone during date-based searches. Thorough testing and adopting standardized timezone practices will be key to correcting this issue in the future.
+
+Highlighting these challenges upfront allows us to tackle them head-on going forward.  
